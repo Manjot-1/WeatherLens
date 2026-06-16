@@ -1,0 +1,6 @@
+{
+  "name": "WeatherLens",
+  "description": "Interactive Weather Data Analysis & Prediction Dashboard suitable for CS student portfolio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
